@@ -1,4 +1,5 @@
-|| command || target || value || description ||
+| command | target | value | description |
+|---------|--------|-------|-------------|
 | checkUrl | URL| STATUSCODE | check url against 
 | clearCookies | | |
 | close | | |
